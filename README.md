@@ -1,4 +1,4 @@
-# Abhishek Khandge's Tech Portfolio  
+# Anish Bachal's Tech Portfolio  
 
 Welcome to my **Tech Portfolio**! I'm a data enthusiast and AI innovator, with a passion for solving complex problems through technology. Explore my projects, skills, and experiences as I embark on my journey to redefine what's possible in **Data Analytics** and **Artificial Intelligence**.  
 
@@ -6,7 +6,7 @@ Welcome to my **Tech Portfolio**! I'm a data enthusiast and AI innovator, with a
 
 ## 🌟 About Me  
 
-I’m currently pursuing a **Master's in Data Analytics** at the **University of Massachusetts Amherst**, with a perfect GPA of 4.0/4.0. Having designed and deployed AI-driven systems in my professional roles and developed advanced ML projects, I thrive at the intersection of **innovation** and **practical application**.  
+I’m currently pursuing a **Master's in Business Analytics** at the **University of Massachusetts Amherst**, with a perfect GPA of 4.0/4.0. Having designed and deployed AI-driven systems in my professional roles and developed advanced ML projects, I thrive at the intersection of **innovation** and **practical application**.  
 
 ---
 
